@@ -5,6 +5,7 @@ terraform {
       version = "~>5.13"
     }
   }
+  required_version = ">=1.13"
 }
 
 provider "vault" {
